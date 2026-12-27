@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="ASCII"?>
+<sdkproject:SdkProject xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:sdkproject="http://www.xilinx.com/sdkproject" name="loc_5_mau_hcsr04" location="D:/Xilinx/vitis/loc_5_mau_hcsr04" platform="D:/Xilinx/vitis/median_5_sample_wrapper_1/export/median_5_sample_wrapper_1/median_5_sample_wrapper_1.xpfm" platformUID="xilinx:arty-a7-35::0.0(custom)" systemProject="loc_5_mau_hcsr04_system" sysConfig="median_5_sample_wrapper_1" runtime="cpp" cpu="standalone_microblaze_0" cpuInstance="microblaze_0" os="standalone" mssSignature="1a5a7de51443ab25486366d608eeb76f">
+  <configuration name="Debug" id="xilinx.gnu.mb.exe.debug.873104387">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+    <lastBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <configuration name="Release" id="xilinx.gnu.mb.exe.release.45072238" dirty="true">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <template appTemplateName="hello_world"/>
+</sdkproject:SdkProject>
