@@ -44,4 +44,4 @@ Mỗi lần ghi vào `DATA_IN`, mẫu mới được đẩy vào cửa sổ 5 m�
 - Terminal UART in 5 mẫu gần nhất cùng giá trị median. Nút BTN0 dùng để tạm dừng/tiếp tục in.
 - Chân nối: Trig vào JA1, Echo vào JA2 (qua cầu chia áp hạ từ 5V xuống 3.3V), cảm biến cấp nguồn 5V0.
 
-Video demo : https://drive.google.com/file/d/1k8ghiCcFEzeVaRH0XrdhbryTKlrEv0jB/view?usp=sharing
+Video demo : https://drive.google.com/drive/folders/1zAjJ-S2uDyAhoyf1YlO5NhgFgDou68HE?usp=sharing
